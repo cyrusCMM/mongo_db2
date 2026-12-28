@@ -1,0 +1,16 @@
+{
+  "name": "gomycode-mongoose-checkpoint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Commented GOMYCODE Mongoose CRUD checkpoint with modern APIs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check models/person.js && node --check operations.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "mongodb": "^6.21.0",
+    "mongoose": "^8.20.0"
+  }
+}
